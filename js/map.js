@@ -31,10 +31,10 @@
         }
 
         try {
-            // 使用OpenFreeMap暗色样式（包含建筑数据）
+            // 使用Stadia Maps暗色主题 - 全球CDN，稳定可靠
             var map = new maplibregl.Map({
                 container: 'map',
-                style: 'https://tiles.openfreemap.org/styles/dark',
+                style: 'https://tiles.stadiamaps.com/styles/stamen_toner_dark.json',
                 center: [TOKYO_LNG, TOKYO_LAT],
                 zoom: TOKYO_ZOOM,
                 pitch: 60,
