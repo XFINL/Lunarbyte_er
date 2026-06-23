@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo - 3D Vector Map</title>
+    
+    <!-- MapLibre GL JS -->
+    <script src='https://cdn.jsdelivr.net/npm/maplibre-gl@latest/dist/maplibre-gl.js'></script>
+    <link href='https://cdn.jsdelivr.net/npm/maplibre-gl@latest/dist/maplibre-gl.css' rel='stylesheet' />
+    
+    <!-- 样式文件 -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <!-- 头部导航 -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">Tokyo</div>
+                <nav class="nav">
+                    <a href="#" class="nav-item">Overview</a>
+                    <a href="#" class="nav-item">Districts</a>
+                    <a href="#" class="nav-item">Data</a>
+                    <a href="#" class="nav-item">About</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- 地图容器 -->
+        <div class="map-container">
+            <div id="map"></div>
+            <div class="map-loading">Loading Map</div>
+        </div>
+
+        <!-- 信息面板 -->
+        <div class="info-panel">
+            <h1 class="info-title">Tokyo</h1>
+            <p class="info-subtitle">Capital of Japan</p>
+            <p class="info-description">
+                Tokyo, the capital of Japan, is a massive metropolis known for its 
+                cutting-edge technology, traditional temples, and vibrant culture. 
+                The city seamlessly blends ultramodern skyscrapers with historic temples, 
+                creating a unique urban landscape that attracts millions of visitors annually.
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript 文件 -->
+    <script src="js/map.js"></script>
+</body>
+</html>
